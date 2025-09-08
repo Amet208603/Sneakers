@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Sneakers</title>
+  <link rel="stylesheet" href="css/style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+  <div class="container">
+    <header class="header">
+      <div class="header__logo">Sneakers</div>
+      <nav class="header__nav">
+        <a href="" class="header__link">Collections</a>
+        <a href="" class="header__link">Men</a>
+        <a href="" class="header__link">Women</a>
+        <a href="" class="header__link">About</a>
+        <a href="" class="header__link">Contact</a>
+      </nav>
+      <div class="header__user">
+        <i class="header__cart-icon fa-solid fa-cart-shopping"></i>
+        <img src="./img/bratan.png" alt="User" class="header__avatar">
+      </div>
+    </header>
+
+    <main class="product">
+      <div class="product__images">
+        <div class="product__main-image">
+          <img src="./img/sneak.png" alt="Sneaker">
+        </div>
+        <div class="product__thumbnails">
+          <img src="./img/item (1).png" class="product__thumb product__thumb--active" alt="">
+          <img src="./img/item (2).png" class="product__thumb" alt="">
+          <img src="./img/item (3).png" class="product__thumb" alt="">
+          <img src="./img/item (4).png" class="product__thumb" alt="">
+        </div>
+      </div>
+
+      <div class="product__details">
+        <p class="product__company">SNEAKER COMPANY</p>
+        <h1 class="product__title">Fall Limited Edition Sneakers</h1>
+        <p class="product__desc">
+          These low-profile sneakers are your perfect casual wear companion.
+          Featuring a durable rubber outer sole, they'll withstand everything the weather can offer.
+        </p>
+
+        <div class="product__price-box">
+          <div class="product__current-price">$125.00 <span class="product__discount">50%</span></div>
+          <div class="product__old-price">$250.00</div>
+        </div>
+
+        <div class="product__actions">
+          <div class="product__quantity">
+            <button class="product__qty-btn">-</button>
+            <span class="product__qty-value">3</span>
+            <button class="product__qty-btn">+</button>
+          </div>
+          <button class="product__add-to-cart">
+            <i class="fa-solid fa-cart-plus"></i> Add to cart
+          </button>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
